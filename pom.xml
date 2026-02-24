@@ -92,7 +92,7 @@
         <dependency>
             <groupId>io.netty</groupId>
             <artifactId>netty-all</artifactId>
-            <version>4.1.48.Final</version>
+            <version>4.2.10.Final</version>
         </dependency>
 
         <!-- CVE-2021-36090: Apache Commons Compress -->
